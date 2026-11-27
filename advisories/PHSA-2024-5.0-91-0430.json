@@ -39,10 +39,17 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "procmail",
+                "purl": "pkg:rpm/vmware/procmail?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2024-5.0-91-0430",
-    "modified": "2026-10-13T04:29:51Z",
+    "modified": "2026-11-02T06:07:31Z",
     "published": "2024-12-19T00:00:00Z",
     "references": [
         {
