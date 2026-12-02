@@ -99,10 +99,17 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "openjdk21",
+                "purl": "pkg:rpm/vmware/openjdk21?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2026-5.0-92-0763",
-    "modified": "2026-10-13T04:29:51Z",
+    "modified": "2026-11-02T06:07:31Z",
     "published": "2026-02-16T00:00:00Z",
     "references": [
         {
