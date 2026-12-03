@@ -234,10 +234,17 @@
                 "name": "binutils",
                 "purl": "pkg:rpm/vmware/binutils?distro=photon-5"
             }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "yajl",
+                "purl": "pkg:rpm/vmware/yajl?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2023-5.0-0096",
-    "modified": "2026-10-13T04:29:51Z",
+    "modified": "2026-11-02T06:07:31Z",
     "published": "2023-09-20T00:00:00Z",
     "references": [
         {
