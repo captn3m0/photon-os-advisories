@@ -19,10 +19,17 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "vim",
+                "purl": "pkg:rpm/vmware/vim?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2026-5.0-92-0950",
-    "modified": "2026-11-02T06:07:31Z",
+    "modified": "2026-12-09T23:40:04Z",
     "published": "2026-08-10T00:00:00Z",
     "references": [
         {

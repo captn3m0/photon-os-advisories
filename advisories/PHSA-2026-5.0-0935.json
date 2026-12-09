@@ -80,10 +80,17 @@
                 "name": "linux",
                 "purl": "pkg:rpm/vmware/linux?distro=photon-5"
             }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "nginx",
+                "purl": "pkg:rpm/vmware/nginx?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2026-5.0-0935",
-    "modified": "2026-10-13T04:29:51Z",
+    "modified": "2026-11-02T06:07:31Z",
     "published": "2026-07-31T00:00:00Z",
     "references": [
         {
