@@ -19,10 +19,30 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "util-linux",
+                "purl": "pkg:rpm/vmware/util-linux?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.38-4.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
         }
     ],
     "id": "PHSA-2024-5.0-92-0242",
-    "modified": "2026-10-13T04:29:51Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2024-04-10T00:00:00Z",
     "references": [
         {
@@ -31,6 +51,7 @@
         }
     ],
     "related": [
-        "CVE-2024-28182"
+        "CVE-2024-28182",
+        "CVE-2024-28085"
     ]
 }

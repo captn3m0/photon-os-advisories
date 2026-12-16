@@ -19,10 +19,17 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "linux",
+                "purl": "pkg:rpm/vmware/linux?distro=photon-4"
+            }
         }
     ],
     "id": "PHSA-2025-4.0-0742",
-    "modified": "2026-03-05T06:24:21Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2025-01-23T00:00:00Z",
     "references": [
         {
@@ -61,6 +68,7 @@
         "CVE-2024-57931",
         "CVE-2024-57938",
         "CVE-2024-57889",
-        "CVE-2024-57900"
+        "CVE-2024-57900",
+        "CVE-2024-50121"
     ]
 }

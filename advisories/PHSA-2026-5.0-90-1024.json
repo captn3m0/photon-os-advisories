@@ -1,0 +1,23 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "iperf",
+                "purl": "pkg:rpm/vmware/iperf?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-90-1024",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-10-07T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-90-1024"
+        }
+    ],
+    "related": [
+        "CVE-2026-71217"
+    ]
+}

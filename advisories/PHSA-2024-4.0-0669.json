@@ -75,10 +75,24 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "linux-aws",
+                "purl": "pkg:rpm/vmware/linux-aws?distro=photon-4"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "linux",
+                "purl": "pkg:rpm/vmware/linux?distro=photon-4"
+            }
         }
     ],
     "id": "PHSA-2024-4.0-0669",
-    "modified": "2026-03-03T06:21:47Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2024-08-19T00:00:00Z",
     "references": [
         {
@@ -107,6 +121,7 @@
         "CVE-2024-41059",
         "CVE-2024-41015",
         "CVE-2024-41017",
-        "CVE-2024-39471"
+        "CVE-2024-39471",
+        "CVE-2022-48666"
     ]
 }

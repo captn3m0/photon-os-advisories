@@ -1,0 +1,63 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "mysql",
+                "purl": "pkg:rpm/vmware/mysql?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.4.13.1-1.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "nginx",
+                "purl": "pkg:rpm/vmware/nginx?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "ruby",
+                "purl": "pkg:rpm/vmware/ruby?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-90-1103",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-12-02T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-90-1103"
+        }
+    ],
+    "related": [
+        "CVE-2026-40701",
+        "CVE-2026-114950",
+        "CVE-2026-42533",
+        "CVE-2026-60005",
+        "CVE-2026-121810",
+        "CVE-2026-123634",
+        "CVE-2026-114951",
+        "CVE-2026-48142",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-132825",
+        "CVE-2026-118899",
+        "CVE-2026-127428",
+        "CVE-2026-113425"
+    ]
+}

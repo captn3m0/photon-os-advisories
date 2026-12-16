@@ -1,0 +1,44 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "gstreamer",
+                "purl": "pkg:rpm/vmware/gstreamer?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.28.7-1.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "id": "PHSA-2026-5.0-90-1087",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-18T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-90-1087"
+        }
+    ],
+    "related": [
+        "CVE-2026-125704",
+        "CVE-2026-2921",
+        "CVE-2026-85150",
+        "CVE-2026-52718",
+        "CVE-2026-52720",
+        "CVE-2026-59692",
+        "CVE-2026-53702",
+        "CVE-2026-59691",
+        "CVE-2026-52721"
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "krb5",
+                "purl": "pkg:rpm/vmware/krb5?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.20.2-17.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "ruby",
+                "purl": "pkg:rpm/vmware/ruby?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-91-1105",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-12-02T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-91-1105"
+        }
+    ],
+    "related": [
+        "CVE-2026-119079",
+        "CVE-2026-112323",
+        "CVE-2026-107778",
+        "CVE-2026-112315",
+        "CVE-2026-112314",
+        "CVE-2026-112318",
+        "CVE-2026-112321",
+        "CVE-2026-107708",
+        "CVE-2026-112319",
+        "CVE-2026-112317",
+        "CVE-2026-132825",
+        "CVE-2026-112320",
+        "CVE-2026-112316",
+        "CVE-2026-112322"
+    ]
+}

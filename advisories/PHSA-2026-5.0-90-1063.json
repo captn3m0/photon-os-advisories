@@ -1,0 +1,41 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "linux-esx",
+                "purl": "pkg:rpm/vmware/linux-esx?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "linux",
+                "purl": "pkg:rpm/vmware/linux?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-PyJWT",
+                "purl": "pkg:rpm/vmware/python3-PyJWT?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-90-1063",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-02T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-90-1063"
+        }
+    ],
+    "related": [
+        "CVE-2026-102267",
+        "CVE-2026-74611",
+        "CVE-2026-89702",
+        "CVE-2026-89530",
+        "CVE-2026-102268"
+    ]
+}

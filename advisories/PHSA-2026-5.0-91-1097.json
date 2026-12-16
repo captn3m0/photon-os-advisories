@@ -1,0 +1,39 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "rabbitmq-server",
+                "purl": "pkg:rpm/vmware/rabbitmq-server?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.4.1-1.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "id": "PHSA-2026-5.0-91-1097",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-26T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-91-1097"
+        }
+    ],
+    "related": [
+        "CVE-2026-57212",
+        "CVE-2026-57219",
+        "CVE-2026-57215",
+        "CVE-2026-57220"
+    ]
+}

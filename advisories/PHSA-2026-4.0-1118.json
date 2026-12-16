@@ -1,0 +1,44 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "nginx",
+                "purl": "pkg:rpm/vmware/nginx?distro=photon-4"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "1.26.3-6.ph4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "id": "PHSA-2026-4.0-1118",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-12-03T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-4.0-1118"
+        }
+    ],
+    "related": [
+        "CVE-2026-121810",
+        "CVE-2026-42055",
+        "CVE-2026-97205",
+        "CVE-2026-42946",
+        "CVE-2026-123634",
+        "CVE-2026-123633",
+        "CVE-2026-15176",
+        "CVE-2026-118899",
+        "CVE-2026-113425"
+    ]
+}

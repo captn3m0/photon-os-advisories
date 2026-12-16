@@ -33,10 +33,37 @@
                 "name": "postgresql16",
                 "purl": "pkg:rpm/vmware/postgresql16?distro=photon-5"
             }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "postgresql17",
+                "purl": "pkg:rpm/vmware/postgresql17?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "17.11-1.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "postgresql18",
+                "purl": "pkg:rpm/vmware/postgresql18?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2026-5.0-92-0959",
-    "modified": "2026-10-21T01:54:21Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2026-08-15T00:00:00Z",
     "references": [
         {
@@ -78,6 +105,7 @@
         "CVE-2026-2003",
         "CVE-2023-5870",
         "CVE-2026-6638",
-        "CVE-2026-6479"
+        "CVE-2026-6479",
+        "CVE-2026-6476"
     ]
 }

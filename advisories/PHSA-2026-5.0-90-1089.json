@@ -1,0 +1,30 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "nodejs",
+                "purl": "pkg:rpm/vmware/nodejs?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-90-1089",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-19T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-90-1089"
+        }
+    ],
+    "related": [
+        "CVE-2026-123874",
+        "CVE-2026-123828",
+        "CVE-2026-126051",
+        "CVE-2026-123868",
+        "CVE-2026-123863",
+        "CVE-2026-123864",
+        "CVE-2026-123866",
+        "CVE-2026-123872"
+    ]
+}

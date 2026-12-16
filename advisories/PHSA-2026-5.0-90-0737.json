@@ -19,10 +19,17 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-tornado",
+                "purl": "pkg:rpm/vmware/python3-tornado?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2026-5.0-90-0737",
-    "modified": "2026-10-13T04:29:51Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2026-01-13T00:00:00Z",
     "references": [
         {
@@ -31,6 +38,8 @@
         }
     ],
     "related": [
-        "CVE-2025-13151"
+        "CVE-2025-13151",
+        "CVE-2025-67725",
+        "CVE-2025-67726"
     ]
 }

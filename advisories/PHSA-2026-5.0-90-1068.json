@@ -1,0 +1,26 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "strongswan",
+                "purl": "pkg:rpm/vmware/strongswan?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-90-1068",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-06T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-90-1068"
+        }
+    ],
+    "related": [
+        "CVE-2026-78132",
+        "CVE-2026-78134",
+        "CVE-2026-78135",
+        "CVE-2026-78130"
+    ]
+}

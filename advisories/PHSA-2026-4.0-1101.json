@@ -1,0 +1,67 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "openssh",
+                "purl": "pkg:rpm/vmware/openssh?distro=photon-4"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "8.9p1-18.ph4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "expat",
+                "purl": "pkg:rpm/vmware/expat?distro=photon-4"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "2.10.0-1.ph4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "id": "PHSA-2026-4.0-1101",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-04T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-4.0-1101"
+        }
+    ],
+    "related": [
+        "CVE-2026-106555",
+        "CVE-2026-66046",
+        "CVE-2026-25210",
+        "CVE-2026-106553",
+        "CVE-2026-72522",
+        "CVE-2026-115506",
+        "CVE-2026-118370",
+        "CVE-2026-76957",
+        "CVE-2026-117610",
+        "CVE-2026-93990",
+        "CVE-2026-113351",
+        "CVE-2026-102633"
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "util-linux",
+                "purl": "pkg:rpm/vmware/util-linux?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-92-0918",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-07-09T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-92-918"
+        }
+    ],
+    "related": []
+}

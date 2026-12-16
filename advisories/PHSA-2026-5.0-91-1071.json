@@ -1,0 +1,100 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "linux-esx",
+                "purl": "pkg:rpm/vmware/linux-esx?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "openssh",
+                "purl": "pkg:rpm/vmware/openssh?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "linux",
+                "purl": "pkg:rpm/vmware/linux?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-PyJWT",
+                "purl": "pkg:rpm/vmware/python3-PyJWT?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "podman",
+                "purl": "pkg:rpm/vmware/podman?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-urllib3",
+                "purl": "pkg:rpm/vmware/python3-urllib3?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-cryptography",
+                "purl": "pkg:rpm/vmware/python3-cryptography?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "mysql",
+                "purl": "pkg:rpm/vmware/mysql?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-click",
+                "purl": "pkg:rpm/vmware/python3-click?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-91-1071",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-11T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-91-1071"
+        }
+    ],
+    "related": [
+        "CVE-2026-69248",
+        "CVE-2026-97689",
+        "CVE-2026-102270",
+        "CVE-2026-26007",
+        "CVE-2026-102271",
+        "CVE-2026-57231",
+        "CVE-2026-102267",
+        "CVE-2026-102266",
+        "CVE-2026-102275",
+        "CVE-2026-7246",
+        "CVE-2026-31613",
+        "CVE-2026-102269",
+        "CVE-2026-97687",
+        "CVE-2026-60592",
+        "CVE-2026-102268",
+        "CVE-2026-74534",
+        "CVE-2026-101917",
+        "CVE-2026-101918",
+        "CVE-2026-70724",
+        "CVE-2026-23227",
+        "CVE-2026-74578",
+        "CVE-2026-69249"
+    ]
+}

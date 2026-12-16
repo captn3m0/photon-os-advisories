@@ -1,0 +1,70 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "openssh",
+                "purl": "pkg:rpm/vmware/openssh?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "10.6p1-2.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-paramiko",
+                "purl": "pkg:rpm/vmware/python3-paramiko?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "5.0.0-2.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-cryptography",
+                "purl": "pkg:rpm/vmware/python3-cryptography?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-92-1060",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-10-30T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-92-1060"
+        }
+    ],
+    "related": [
+        "CVE-2024-0727",
+        "CVE-2026-106552",
+        "CVE-2026-106582",
+        "CVE-2026-44405",
+        "CVE-2026-106586",
+        "CVE-2026-106585",
+        "CVE-2026-106584",
+        "CVE-2026-69247"
+    ]
+}

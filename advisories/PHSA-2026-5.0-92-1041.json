@@ -6,10 +6,30 @@
                 "name": "mariadb",
                 "purl": "pkg:rpm/vmware/mariadb?distro=photon-5"
             }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "mariadb",
+                "purl": "pkg:rpm/vmware/mariadb?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "11.8.9-1.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
         }
     ],
     "id": "PHSA-2026-5.0-92-1041",
-    "modified": "2026-11-02T06:07:31Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2026-10-19T00:00:00Z",
     "references": [
         {
@@ -17,5 +37,20 @@
             "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-92-1041"
         }
     ],
-    "related": []
+    "related": [
+        "CVE-2026-107823",
+        "CVE-2026-107818",
+        "CVE-2026-107814",
+        "CVE-2026-107815",
+        "CVE-2026-107817",
+        "CVE-2026-92262",
+        "CVE-2026-85746",
+        "CVE-2026-107816",
+        "CVE-2026-85745",
+        "CVE-2026-107822",
+        "CVE-2026-97380",
+        "CVE-2026-107821",
+        "CVE-2026-85985",
+        "CVE-2026-86047"
+    ]
 }

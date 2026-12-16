@@ -53,10 +53,17 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "zlib",
+                "purl": "pkg:rpm/vmware/zlib?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2026-5.0-90-0874",
-    "modified": "2026-10-13T04:29:51Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2026-06-11T00:00:00Z",
     "references": [
         {
@@ -85,6 +92,7 @@
         "CVE-2026-42768",
         "CVE-2026-34181",
         "CVE-2026-45446",
-        "CVE-2025-7424"
+        "CVE-2025-7424",
+        "CVE-2023-45853"
     ]
 }

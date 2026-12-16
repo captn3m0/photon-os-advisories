@@ -1,0 +1,48 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "ruby",
+                "purl": "pkg:rpm/vmware/ruby?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "podman",
+                "purl": "pkg:rpm/vmware/podman?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "rubygem-msgpack",
+                "purl": "pkg:rpm/vmware/rubygem-msgpack?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "rubygem-activesupport",
+                "purl": "pkg:rpm/vmware/rubygem-activesupport?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-92-1090",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-19T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-92-1090"
+        }
+    ],
+    "related": [
+        "CVE-2026-126080",
+        "CVE-2026-94603",
+        "CVE-2026-126075",
+        "CVE-2026-97229",
+        "CVE-2026-126366"
+    ]
+}

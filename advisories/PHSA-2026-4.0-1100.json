@@ -1,0 +1,101 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "rsync",
+                "purl": "pkg:rpm/vmware/rsync?distro=photon-4"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "3.5.1-1.ph4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "strongswan",
+                "purl": "pkg:rpm/vmware/strongswan?distro=photon-4"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "5.9.8-8.ph4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "gawk",
+                "purl": "pkg:rpm/vmware/gawk?distro=photon-4"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "5.1.1-2.ph4"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        }
+    ],
+    "id": "PHSA-2026-4.0-1100",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-03T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-4.0-1100"
+        }
+    ],
+    "related": [
+        "CVE-2026-78132",
+        "CVE-2026-78135",
+        "CVE-2026-70463",
+        "CVE-2026-53803",
+        "CVE-2026-53793",
+        "CVE-2026-70458",
+        "CVE-2026-53790",
+        "CVE-2026-53802",
+        "CVE-2026-70455",
+        "CVE-2026-53784",
+        "CVE-2026-70454",
+        "CVE-2026-53785",
+        "CVE-2026-70456",
+        "CVE-2026-70452",
+        "CVE-2026-53789",
+        "CVE-2026-53791",
+        "CVE-2026-78134",
+        "CVE-2026-53783",
+        "CVE-2026-53795",
+        "CVE-2026-78130",
+        "CVE-2026-70460",
+        "CVE-2026-40553",
+        "CVE-2026-70457",
+        "CVE-2026-70453",
+        "CVE-2026-70464",
+        "CVE-2026-70461"
+    ]
+}

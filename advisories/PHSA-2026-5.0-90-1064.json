@@ -1,0 +1,32 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "iperf",
+                "purl": "pkg:rpm/vmware/iperf?distro=photon-5"
+            }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "gawk",
+                "purl": "pkg:rpm/vmware/gawk?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-90-1064",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-04T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-90-1064"
+        }
+    ],
+    "related": [
+        "CVE-2026-101276",
+        "CVE-2026-101283",
+        "CVE-2026-40553"
+    ]
+}

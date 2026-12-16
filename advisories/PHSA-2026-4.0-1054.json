@@ -19,10 +19,17 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:4.0",
+                "name": "linux",
+                "purl": "pkg:rpm/vmware/linux?distro=photon-4"
+            }
         }
     ],
     "id": "PHSA-2026-4.0-1054",
-    "modified": "2026-07-14T06:50:42Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2026-07-09T00:00:00Z",
     "references": [
         {
@@ -140,6 +147,14 @@
         "CVE-2026-52946",
         "CVE-2026-53238",
         "CVE-2026-53325",
-        "CVE-2023-54129"
+        "CVE-2023-54129",
+        "CVE-2025-38250",
+        "CVE-2026-31489",
+        "CVE-2026-23204",
+        "CVE-2025-38129",
+        "CVE-2026-31715",
+        "CVE-2025-21863",
+        "CVE-2026-23099",
+        "CVE-2026-46208"
     ]
 }

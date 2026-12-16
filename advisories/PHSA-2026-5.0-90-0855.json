@@ -69,10 +69,17 @@
                 "name": "gtk3",
                 "purl": "pkg:rpm/vmware/gtk3?distro=photon-5"
             }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "rubygem-activesupport",
+                "purl": "pkg:rpm/vmware/rubygem-activesupport?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2026-5.0-90-0855",
-    "modified": "2026-10-13T04:29:51Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2026-05-22T00:00:00Z",
     "references": [
         {
@@ -113,6 +120,7 @@
         "CVE-2024-33602",
         "CVE-2025-32415",
         "CVE-2026-27144",
-        "CVE-2026-27143"
+        "CVE-2026-27143",
+        "CVE-2026-33176"
     ]
 }

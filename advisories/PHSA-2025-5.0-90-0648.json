@@ -39,10 +39,30 @@
                     "type": "ECOSYSTEM"
                 }
             ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "gdb",
+                "purl": "pkg:rpm/vmware/gdb?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "13.2-6.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
         }
     ],
     "id": "PHSA-2025-5.0-90-0648",
-    "modified": "2026-11-02T06:07:31Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2025-10-21T00:00:00Z",
     "references": [
         {
@@ -52,6 +72,9 @@
     ],
     "related": [
         "CVE-2025-24528",
-        "CVE-2025-10230"
+        "CVE-2025-10230",
+        "CVE-2023-39130",
+        "CVE-2023-39129",
+        "CVE-2023-39128"
     ]
 }

@@ -1,0 +1,28 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "linux-esx",
+                "purl": "pkg:rpm/vmware/linux-esx?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-90-1043",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-10-20T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-90-1043"
+        }
+    ],
+    "related": [
+        "CVE-2026-31663",
+        "CVE-2026-23171",
+        "CVE-2025-71068",
+        "CVE-2026-53362",
+        "CVE-2025-68219",
+        "CVE-2025-38616"
+    ]
+}

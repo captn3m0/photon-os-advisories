@@ -1,0 +1,71 @@
+{
+    "affected": [
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "kafka",
+                "purl": "pkg:rpm/vmware/kafka?distro=photon-5"
+            },
+            "ranges": [
+                {
+                    "events": [
+                        {
+                            "introduced": "0"
+                        },
+                        {
+                            "fixed": "4.3.2-1.ph5"
+                        }
+                    ],
+                    "type": "ECOSYSTEM"
+                }
+            ]
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "nodejs",
+                "purl": "pkg:rpm/vmware/nodejs?distro=photon-5"
+            }
+        }
+    ],
+    "id": "PHSA-2026-5.0-91-1089",
+    "modified": "2026-12-16T07:26:59Z",
+    "published": "2026-11-19T00:00:00Z",
+    "references": [
+        {
+            "type": "ADVISORY",
+            "url": "https://github.com/vmware/photon/wiki/Security-Update-5.0-91-1089"
+        }
+    ],
+    "related": [
+        "CVE-2026-123874",
+        "CVE-2026-123828",
+        "CVE-2026-123871",
+        "CVE-2026-54512",
+        "CVE-2026-91776",
+        "CVE-2026-123866",
+        "CVE-2026-123829",
+        "CVE-2026-126051",
+        "CVE-2026-123877",
+        "CVE-2026-116593",
+        "CVE-2026-123863",
+        "CVE-2026-123864",
+        "CVE-2026-123865",
+        "CVE-2026-106071",
+        "CVE-2026-111496",
+        "CVE-2026-111108",
+        "CVE-2026-123875",
+        "CVE-2026-114349",
+        "CVE-2026-123868",
+        "CVE-2026-123862",
+        "CVE-2026-112375",
+        "CVE-2026-68497",
+        "CVE-2026-91777",
+        "CVE-2026-111115",
+        "CVE-2026-123867",
+        "CVE-2026-89407",
+        "CVE-2026-54513",
+        "CVE-2026-89425",
+        "CVE-2026-123872"
+    ]
+}

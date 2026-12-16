@@ -53,10 +53,17 @@
                 "name": "linux",
                 "purl": "pkg:rpm/vmware/linux?distro=photon-5"
             }
+        },
+        {
+            "package": {
+                "ecosystem": "Photon OS:5.0",
+                "name": "python3-tornado",
+                "purl": "pkg:rpm/vmware/python3-tornado?distro=photon-5"
+            }
         }
     ],
     "id": "PHSA-2026-5.0-90-0830",
-    "modified": "2026-11-02T06:07:31Z",
+    "modified": "2026-12-16T07:26:59Z",
     "published": "2026-04-23T00:00:00Z",
     "references": [
         {
@@ -68,6 +75,7 @@
         "CVE-2026-34743",
         "CVE-2026-23268",
         "CVE-2026-35385",
-        "CVE-2026-35414"
+        "CVE-2026-35414",
+        "CVE-2026-31958"
     ]
 }
